@@ -75,3 +75,7 @@ Resources/en.xml
 Resources/fr.xml
 Plugins
 /Components
+
+Libraries/lib4d-arm64.dylib
+Settings/buildApp.4DSettings
+buildApp.xml
