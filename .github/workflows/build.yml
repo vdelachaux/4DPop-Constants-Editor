@@ -25,7 +25,7 @@ jobs:
       - name: Prepare build inputs
         uses: vdelachaux/prepare-build-inputs@main
         with:
-          component-name: 4DPop Constants Editor
+          component-name: "4DPop Constants Editor"
 
       - name: Build
         uses: 4d/build4d-action@main
